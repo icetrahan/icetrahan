@@ -1,17 +1,17 @@
 {
   "total_repos_analyzed": 103,
-  "total_lines_added": 6449641,
-  "total_commits": 29081,
+  "total_lines_added": 6451344,
+  "total_commits": 29095,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 4562491,
+      "lines_added": 4562900,
       "percentage": 70.7,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "lines_added": 1356190,
+      "lines_added": 1357480,
       "percentage": 21.0,
       "color": "#3572A5"
     },
@@ -35,7 +35,7 @@
     },
     {
       "name": "Shell",
-      "lines_added": 47910,
+      "lines_added": 47914,
       "percentage": 0.7,
       "color": "#89e051"
     },
@@ -523,11 +523,11 @@
       }
     },
     "icetrahan/primal-billing": {
-      "last_sha": "217a6df7d256caa555a40ffadb53e3acf899dae0",
-      "total_commits": 1288,
-      "total_lines": 538690,
+      "last_sha": "a5e7399b0c437210f573259bc9cecc31de8ec039",
+      "total_commits": 1289,
+      "total_lines": 538903,
       "lang_lines": {
-        "TypeScript": 535669,
+        "TypeScript": 535882,
         "SQL": 1702,
         "JavaScript": 700,
         "Python": 555,
@@ -697,13 +697,13 @@
       }
     },
     "icetrahan/primal-hosted-data": {
-      "last_sha": "7b665aea64def796fb63e09c267ca577bf526779",
-      "total_commits": 2136,
-      "total_lines": 509912,
+      "last_sha": "c056b49ed0d96a563ba1daf7a385a62866482027",
+      "total_commits": 2139,
+      "total_lines": 510112,
       "lang_lines": {
-        "TypeScript": 459335,
+        "TypeScript": 459531,
         "SQL": 20858,
-        "Shell": 10659,
+        "Shell": 10663,
         "Python": 17524,
         "JavaScript": 1536
       }
@@ -739,11 +739,11 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "1423c916a4f459534602178afbce76f68dbe881c",
-      "total_commits": 16751,
-      "total_lines": 586171,
+      "last_sha": "07317781a37809e777bd7fb94d0d8223043bee11",
+      "total_commits": 16760,
+      "total_lines": 587047,
       "lang_lines": {
-        "Python": 537340,
+        "Python": 538216,
         "Shell": 10213,
         "JavaScript": 15988,
         "Lua": 134,
@@ -836,11 +836,11 @@
       }
     },
     "icetrahan/isle-mod-project": {
-      "last_sha": "194b8cf99018950b66ddfc6745715dc67831f21c",
-      "total_commits": 98,
-      "total_lines": 128450,
+      "last_sha": "78ac18b34316b88757320bc70c2d7b0d7a687874",
+      "total_commits": 99,
+      "total_lines": 128864,
       "lang_lines": {
-        "Python": 124117,
+        "Python": 124531,
         "C++": 2841,
         "C#": 1225,
         "Shell": 267

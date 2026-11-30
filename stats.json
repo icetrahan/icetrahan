@@ -1,18 +1,18 @@
 {
   "total_repos_analyzed": 103,
-  "total_lines_added": 6470480,
-  "total_commits": 29225,
+  "total_lines_added": 6477377,
+  "total_commits": 29288,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 4573438,
+      "lines_added": 4578283,
       "percentage": 70.7,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "lines_added": 1362203,
-      "percentage": 21.1,
+      "lines_added": 1363251,
+      "percentage": 21.0,
       "color": "#3572A5"
     },
     {
@@ -23,13 +23,13 @@
     },
     {
       "name": "C++",
-      "lines_added": 72216,
+      "lines_added": 72274,
       "percentage": 1.1,
       "color": "#f34b7d"
     },
     {
       "name": "SQL",
-      "lines_added": 70997,
+      "lines_added": 71015,
       "percentage": 1.1,
       "color": "#e38c00"
     },
@@ -58,10 +58,10 @@
       "color": "#555555"
     },
     {
-      "name": "Swift",
-      "lines_added": 259,
+      "name": "Go",
+      "lines_added": 928,
       "percentage": 0.0,
-      "color": "#F05138"
+      "color": "#00ADD8"
     }
   ],
   "_cache": {
@@ -82,14 +82,15 @@
       }
     },
     "Arvo-OFM/ofmanager-api": {
-      "last_sha": "d59a60d94551097e156bb2acc1d46f778948e185",
-      "total_commits": 179,
-      "total_lines": 99419,
+      "last_sha": "737c07264b83addcabc2afbbf9cbaf70f61e8773",
+      "total_commits": 181,
+      "total_lines": 101211,
       "lang_lines": {
-        "TypeScript": 97024,
+        "TypeScript": 97888,
         "SQL": 1059,
         "JavaScript": 552,
-        "Shell": 784
+        "Shell": 784,
+        "Go": 928
       }
     },
     "Arvo-OFM/betterfans": {
@@ -101,11 +102,11 @@
       }
     },
     "Arvo-Devs/ofmanager-apps": {
-      "last_sha": "d51ccdf5c45d21ab409100f827fa59a9d7b10076",
-      "total_commits": 265,
-      "total_lines": 295964,
+      "last_sha": "fe9de71e2c81268b92d59b29a137061eac04ec48",
+      "total_commits": 267,
+      "total_lines": 296298,
       "lang_lines": {
-        "TypeScript": 295565,
+        "TypeScript": 295899,
         "JavaScript": 399
       }
     },
@@ -523,11 +524,11 @@
       }
     },
     "icetrahan/primal-billing": {
-      "last_sha": "b1543b46f8b562e1884e9783fcdae8c0d2e59406",
-      "total_commits": 1293,
-      "total_lines": 541532,
+      "last_sha": "f92f556a0842f9b6bfcc43abc106841e49542ced",
+      "total_commits": 1302,
+      "total_lines": 544818,
       "lang_lines": {
-        "TypeScript": 538511,
+        "TypeScript": 541797,
         "SQL": 1702,
         "JavaScript": 700,
         "Python": 555,
@@ -679,11 +680,11 @@
       }
     },
     "icetrahan/primal-tenant-web": {
-      "last_sha": "41635b63460471485d794afebe9a8b8a045f2830",
-      "total_commits": 1133,
-      "total_lines": 488927,
+      "last_sha": "2f65915ee114d2ccd93c9c014431b0e677d3cdab",
+      "total_commits": 1135,
+      "total_lines": 489072,
       "lang_lines": {
-        "TypeScript": 485096,
+        "TypeScript": 485241,
         "Python": 2140,
         "JavaScript": 1553,
         "Shell": 138
@@ -698,12 +699,12 @@
       }
     },
     "icetrahan/primal-hosted-data": {
-      "last_sha": "f0b3e5b844563bf7c89d162c4a91b5a965a4ca19",
-      "total_commits": 2162,
-      "total_lines": 511833,
+      "last_sha": "568a2c3c90662abba99c1240b77ddc332f5af605",
+      "total_commits": 2169,
+      "total_lines": 512067,
       "lang_lines": {
-        "TypeScript": 461252,
-        "SQL": 20858,
+        "TypeScript": 461468,
+        "SQL": 20876,
         "Shell": 10663,
         "Python": 17524,
         "JavaScript": 1536
@@ -740,11 +741,11 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "57e59bb8fb32988c501a77c38d56f13736362b58",
-      "total_commits": 16833,
-      "total_lines": 591307,
+      "last_sha": "7f739479d966c12538141fa1dbcc7f1c046e38fe",
+      "total_commits": 16872,
+      "total_lines": 592329,
       "lang_lines": {
-        "Python": 542061,
+        "Python": 543083,
         "Shell": 10306,
         "JavaScript": 16288,
         "Lua": 134,
@@ -756,12 +757,12 @@
       }
     },
     "icetrahan/isle-mod-legacy": {
-      "last_sha": "7f35e64791f626252af47411f3ed18d110a442e6",
-      "total_commits": 60,
-      "total_lines": 16959,
+      "last_sha": "991a47b0f5e0070f5a1816a38efa43f8303209e6",
+      "total_commits": 62,
+      "total_lines": 17043,
       "lang_lines": {
-        "C++": 11099,
-        "Python": 3630,
+        "C++": 11157,
+        "Python": 3656,
         "C": 2230
       }
     },

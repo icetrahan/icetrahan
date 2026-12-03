@@ -1,42 +1,42 @@
 {
   "total_repos_analyzed": 103,
-  "total_lines_added": 6566438,
-  "total_commits": 30027,
+  "total_lines_added": 6723746,
+  "total_commits": 30101,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 4612698,
-      "percentage": 70.3,
+      "lines_added": 4760797,
+      "percentage": 70.8,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "lines_added": 1409193,
-      "percentage": 21.5,
+      "lines_added": 1413712,
+      "percentage": 21.0,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "lines_added": 287602,
-      "percentage": 4.4,
+      "lines_added": 288140,
+      "percentage": 4.3,
       "color": "#f1e05a"
     },
     {
       "name": "C++",
       "lines_added": 76380,
-      "percentage": 1.2,
+      "percentage": 1.1,
       "color": "#f34b7d"
     },
     {
       "name": "SQL",
-      "lines_added": 71192,
+      "lines_added": 71318,
       "percentage": 1.1,
       "color": "#e38c00"
     },
     {
       "name": "Shell",
-      "lines_added": 50396,
-      "percentage": 0.8,
+      "lines_added": 50418,
+      "percentage": 0.7,
       "color": "#89e051"
     },
     {
@@ -52,16 +52,16 @@
       "color": "#178600"
     },
     {
+      "name": "Go",
+      "lines_added": 4932,
+      "percentage": 0.1,
+      "color": "#00ADD8"
+    },
+    {
       "name": "C",
       "lines_added": 4535,
       "percentage": 0.1,
       "color": "#555555"
-    },
-    {
-      "name": "Go",
-      "lines_added": 928,
-      "percentage": 0.0,
-      "color": "#00ADD8"
     }
   ],
   "_cache": {
@@ -82,15 +82,16 @@
       }
     },
     "Arvo-OFM/ofmanager-api": {
-      "last_sha": "7fbf326565c1e9ea0ab092f79b38619fd3511490",
-      "total_commits": 184,
-      "total_lines": 101492,
+      "last_sha": "24b95e799a1a02b9b33dd98fbd69ead597109a36",
+      "total_commits": 212,
+      "total_lines": 257409,
       "lang_lines": {
-        "TypeScript": 98169,
-        "SQL": 1059,
-        "JavaScript": 552,
-        "Shell": 784,
-        "Go": 928
+        "TypeScript": 245111,
+        "SQL": 1185,
+        "JavaScript": 1090,
+        "Shell": 806,
+        "Go": 4932,
+        "Python": 4285
       }
     },
     "Arvo-OFM/betterfans": {
@@ -481,11 +482,11 @@
       }
     },
     "Arvo-Devs/delete-my-leaks": {
-      "last_sha": "c9ce733e77e5018cf76fdf6c4f6391708bdf7005",
-      "total_commits": 1985,
-      "total_lines": 1644937,
+      "last_sha": "987c8ad4f486526368f573c0255bd22704120333",
+      "total_commits": 1987,
+      "total_lines": 1645231,
       "lang_lines": {
-        "TypeScript": 1615244,
+        "TypeScript": 1615538,
         "JavaScript": 8695,
         "SQL": 19099,
         "Shell": 1899
@@ -741,11 +742,11 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "394be0bc4a82fce8b949666d83f76ea6f7492c79",
-      "total_commits": 17347,
-      "total_lines": 609643,
+      "last_sha": "c525e053488bde9f6f07887f2a97842c9a7cf535",
+      "total_commits": 17390,
+      "total_lines": 609877,
       "lang_lines": {
-        "Python": 560018,
+        "Python": 560252,
         "Shell": 10311,
         "JavaScript": 16288,
         "Lua": 134,
@@ -886,11 +887,11 @@
       }
     },
     "DungeonNexusEntertainment/DNEWebsite": {
-      "last_sha": "3fa84504c298961f347f8bb10800fc96ea33e1e1",
-      "total_commits": 139,
-      "total_lines": 74343,
+      "last_sha": "f759d7e895d04d5d8c3a7dc5bb3a35b3a271c75d",
+      "total_commits": 140,
+      "total_lines": 75206,
       "lang_lines": {
-        "TypeScript": 73651,
+        "TypeScript": 74514,
         "SQL": 692
       }
     },

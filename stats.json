@@ -1,24 +1,24 @@
 {
   "total_repos_analyzed": 103,
-  "total_lines_added": 6773925,
-  "total_commits": 30395,
+  "total_lines_added": 6782574,
+  "total_commits": 30461,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 4799140,
+      "lines_added": 4807696,
       "percentage": 70.9,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "lines_added": 1423957,
+      "lines_added": 1424050,
       "percentage": 21.0,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
       "lines_added": 288140,
-      "percentage": 4.3,
+      "percentage": 4.2,
       "color": "#f1e05a"
     },
     {
@@ -482,11 +482,11 @@
       }
     },
     "Arvo-Devs/delete-my-leaks": {
-      "last_sha": "08bb35f9d9e0aabf2bca7a88d7ebce237978aca7",
-      "total_commits": 1999,
-      "total_lines": 1647100,
+      "last_sha": "23ee4034fba35dd2214a2cb1a63cebd794718602",
+      "total_commits": 2012,
+      "total_lines": 1652315,
       "lang_lines": {
-        "TypeScript": 1617407,
+        "TypeScript": 1622622,
         "JavaScript": 8695,
         "SQL": 19099,
         "Shell": 1899
@@ -525,11 +525,11 @@
       }
     },
     "icetrahan/primal-billing": {
-      "last_sha": "add5e738cb19a40bbd5d71f0fc2dabbca019924f",
-      "total_commits": 1371,
-      "total_lines": 570819,
+      "last_sha": "a5289cc3bf4cef58d41e5102c2be4bba6eb977cb",
+      "total_commits": 1374,
+      "total_lines": 573315,
       "lang_lines": {
-        "TypeScript": 567493,
+        "TypeScript": 569989,
         "SQL": 1842,
         "JavaScript": 865,
         "Python": 555,
@@ -701,11 +701,11 @@
       }
     },
     "icetrahan/primal-hosted-data": {
-      "last_sha": "d6e7d9a1052168f5378ca6be00e1adc8facd73c8",
-      "total_commits": 2273,
-      "total_lines": 523617,
+      "last_sha": "f9c38aef7fe6afc60a8cb594fd235152b3d92224",
+      "total_commits": 2277,
+      "total_lines": 524462,
       "lang_lines": {
-        "TypeScript": 472997,
+        "TypeScript": 473842,
         "SQL": 20897,
         "Shell": 10663,
         "Python": 17524,
@@ -743,11 +743,11 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "942ee30c8949e859294184e3700bc6b57a6f407f",
-      "total_commits": 17569,
-      "total_lines": 616228,
+      "last_sha": "342430edfa7840e0e491dd5652b2c159d4392f66",
+      "total_commits": 17615,
+      "total_lines": 616321,
       "lang_lines": {
-        "Python": 566084,
+        "Python": 566177,
         "Shell": 10572,
         "JavaScript": 16288,
         "Lua": 134,

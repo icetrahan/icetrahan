@@ -1,29 +1,29 @@
 {
   "total_repos_analyzed": 103,
-  "total_lines_added": 7248215,
-  "total_commits": 32712,
+  "total_lines_added": 7264916,
+  "total_commits": 32797,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 5167461,
-      "percentage": 71.3,
+      "lines_added": 5183740,
+      "percentage": 71.4,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "lines_added": 1497521,
-      "percentage": 20.7,
+      "lines_added": 1497541,
+      "percentage": 20.6,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
       "lines_added": 294022,
-      "percentage": 4.1,
+      "percentage": 4.0,
       "color": "#f1e05a"
     },
     {
       "name": "C++",
-      "lines_added": 87014,
+      "lines_added": 87410,
       "percentage": 1.2,
       "color": "#f34b7d"
     },
@@ -35,7 +35,7 @@
     },
     {
       "name": "Shell",
-      "lines_added": 52033,
+      "lines_added": 52039,
       "percentage": 0.7,
       "color": "#89e051"
     },
@@ -701,13 +701,13 @@
       }
     },
     "icetrahan/primal-hosted-data": {
-      "last_sha": "3dff1b60c0646b01c9333c77c1fdfcd95ab23914",
-      "total_commits": 2548,
-      "total_lines": 574278,
+      "last_sha": "d28b2c38c776fdcbebd6d8302f14e8a92b734340",
+      "total_commits": 2553,
+      "total_lines": 590563,
       "lang_lines": {
-        "TypeScript": 521598,
+        "TypeScript": 537877,
         "SQL": 22859,
-        "Shell": 10761,
+        "Shell": 10767,
         "Python": 17524,
         "JavaScript": 1536
       }
@@ -744,8 +744,8 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "ff491a7c5ea726f9555ba528212ca378fe00627f",
-      "total_commits": 18794,
+      "last_sha": "b87a313813bb086b8fe15758c222bf0886de0643",
+      "total_commits": 18872,
       "total_lines": 633861,
       "lang_lines": {
         "Python": 582911,
@@ -770,13 +770,13 @@
       }
     },
     "icetrahan/isle-mod-evrima": {
-      "last_sha": "9608a3cbf6f8eb3efcb0075cfe6a7bf327bb2236",
-      "total_commits": 79,
-      "total_lines": 58702,
+      "last_sha": "08a276dda49750070629691e6af2a853c626b4a8",
+      "total_commits": 81,
+      "total_lines": 59118,
       "lang_lines": {
-        "C++": 52748,
+        "C++": 53144,
         "C": 2230,
-        "Python": 3724
+        "Python": 3744
       }
     },
     "icetrahan/primal-middleware": {

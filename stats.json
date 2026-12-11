@@ -1,12 +1,12 @@
 {
   "total_repos_analyzed": 103,
-  "total_lines_added": 7234257,
-  "total_commits": 32616,
+  "total_lines_added": 7248215,
+  "total_commits": 32711,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 5153503,
-      "percentage": 71.2,
+      "lines_added": 5167461,
+      "percentage": 71.3,
       "color": "#3178c6"
     },
     {
@@ -82,11 +82,11 @@
       }
     },
     "Arvo-OFM/ofmanager-api": {
-      "last_sha": "636bd73aad0a483755bb9bf6e36ad9ba444e876f",
-      "total_commits": 382,
-      "total_lines": 392668,
+      "last_sha": "bf54f210b0c13bd2a0b185c56a69210ffd653965",
+      "total_commits": 396,
+      "total_lines": 397729,
       "lang_lines": {
-        "TypeScript": 364500,
+        "TypeScript": 369561,
         "SQL": 1547,
         "JavaScript": 3590,
         "Shell": 1394,
@@ -103,11 +103,11 @@
       }
     },
     "Arvo-Devs/ofmanager-apps": {
-      "last_sha": "373fb93725729bd9c5d6ef9b45a79d631b032b41",
-      "total_commits": 424,
-      "total_lines": 411429,
+      "last_sha": "2649e490b2d3b554deb50176368ed9fc4f09830e",
+      "total_commits": 428,
+      "total_lines": 412770,
       "lang_lines": {
-        "TypeScript": 411030,
+        "TypeScript": 412371,
         "JavaScript": 399
       }
     },
@@ -701,11 +701,11 @@
       }
     },
     "icetrahan/primal-hosted-data": {
-      "last_sha": "68c40d9b2a8167d012758b006f4f88300a4c0c9b",
-      "total_commits": 2544,
-      "total_lines": 566722,
+      "last_sha": "3dff1b60c0646b01c9333c77c1fdfcd95ab23914",
+      "total_commits": 2548,
+      "total_lines": 574278,
       "lang_lines": {
-        "TypeScript": 514042,
+        "TypeScript": 521598,
         "SQL": 22859,
         "Shell": 10761,
         "Python": 17524,
@@ -744,8 +744,8 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "0a42229fc7866091857460a7694c12a2e5a0b8d7",
-      "total_commits": 18721,
+      "last_sha": "ff491a7c5ea726f9555ba528212ca378fe00627f",
+      "total_commits": 18794,
       "total_lines": 633861,
       "lang_lines": {
         "Python": 582911,

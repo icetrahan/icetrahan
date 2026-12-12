@@ -1,17 +1,17 @@
 {
   "total_repos_analyzed": 103,
-  "total_lines_added": 7451792,
-  "total_commits": 33293,
+  "total_lines_added": 7453036,
+  "total_commits": 33306,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 5361873,
+      "lines_added": 5362975,
       "percentage": 72.0,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "lines_added": 1502263,
+      "lines_added": 1502375,
       "percentage": 20.2,
       "color": "#3572A5"
     },
@@ -29,13 +29,13 @@
     },
     {
       "name": "SQL",
-      "lines_added": 76389,
+      "lines_added": 76409,
       "percentage": 1.0,
       "color": "#e38c00"
     },
     {
       "name": "Shell",
-      "lines_added": 52137,
+      "lines_added": 52147,
       "percentage": 0.7,
       "color": "#89e051"
     },
@@ -525,11 +525,11 @@
       }
     },
     "icetrahan/primal-billing": {
-      "last_sha": "f63ad06cebd465a19a63cb217b1e19da78fc99f0",
-      "total_commits": 1568,
-      "total_lines": 637534,
+      "last_sha": "52ddde289adc72381e2534d1ee64739ea4c88c7e",
+      "total_commits": 1570,
+      "total_lines": 638026,
       "lang_lines": {
-        "TypeScript": 633570,
+        "TypeScript": 634062,
         "SQL": 2153,
         "JavaScript": 1192,
         "Python": 555,
@@ -701,13 +701,13 @@
       }
     },
     "icetrahan/primal-hosted-data": {
-      "last_sha": "6e9eb881b2274632d60fe46b94b369ec1c90428d",
-      "total_commits": 2633,
-      "total_lines": 665759,
+      "last_sha": "ced9044ddcc232b2dc0b76d68552e457433bd778",
+      "total_commits": 2635,
+      "total_lines": 666379,
       "lang_lines": {
-        "TypeScript": 611748,
+        "TypeScript": 612358,
         "SQL": 24086,
-        "Shell": 10865,
+        "Shell": 10875,
         "Python": 17524,
         "JavaScript": 1536
       }
@@ -744,16 +744,16 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "f04157ec4dbaaffad6550d7b0c4618e7acf06bc9",
-      "total_commits": 19095,
-      "total_lines": 635698,
+      "last_sha": "2b53914a6d1883993df34cc935f297d28553b2c7",
+      "total_commits": 19104,
+      "total_lines": 635830,
       "lang_lines": {
-        "Python": 584748,
+        "Python": 584860,
         "Shell": 10940,
         "JavaScript": 16371,
         "Lua": 134,
         "C#": 4339,
-        "SQL": 8812,
+        "SQL": 8832,
         "TypeScript": 8356,
         "Java": 105,
         "C++": 1893

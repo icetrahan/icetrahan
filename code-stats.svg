@@ -18,7 +18,7 @@
     <circle cx="6" cy="8" r="6" fill="#3178c6"/>
     <text x="18" y="12" class="lang-name">TypeScript</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="216.17613974937169" height="10" fill="#3178c6" rx="5"/>
+    <rect x="0" y="20" width="216.18442717779715" height="10" fill="#3178c6" rx="5"/>
     <text x="315" y="14" class="lang-stats">5.4M lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">72.1%</text>
   </g>
@@ -27,7 +27,7 @@
     <circle cx="6" cy="8" r="6" fill="#3572A5"/>
     <text x="18" y="12" class="lang-name">Python</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="60.567159316960755" height="10" fill="#3572A5" rx="5"/>
+    <rect x="0" y="20" width="60.561550031697514" height="10" fill="#3572A5" rx="5"/>
     <text x="315" y="14" class="lang-stats">1.5M lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">20.2%</text>
   </g>
@@ -36,7 +36,7 @@
     <circle cx="6" cy="8" r="6" fill="#f1e05a"/>
     <text x="18" y="12" class="lang-name">JavaScript</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="11.855901200084183" height="10" fill="#f1e05a" rx="5"/>
+    <rect x="0" y="20" width="11.853919434276484" height="10" fill="#f1e05a" rx="5"/>
     <text x="315" y="14" class="lang-stats">294.1k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">4.0%</text>
   </g>
@@ -45,7 +45,7 @@
     <circle cx="6" cy="8" r="6" fill="#f34b7d"/>
     <text x="18" y="12" class="lang-name">C++</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="3.559249872798979" height="10" fill="#f34b7d" rx="5"/>
+    <rect x="0" y="20" width="3.5586549285952502" height="10" fill="#f34b7d" rx="5"/>
     <text x="315" y="14" class="lang-stats">88.3k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">1.2%</text>
   </g>
@@ -54,7 +54,7 @@
     <circle cx="6" cy="8" r="6" fill="#e38c00"/>
     <text x="18" y="12" class="lang-name">SQL</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="3.0797967686505725" height="10" fill="#e38c00" rx="5"/>
+    <rect x="0" y="20" width="3.0800881779662044" height="10" fill="#e38c00" rx="5"/>
     <text x="315" y="14" class="lang-stats">76.4k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">1.0%</text>
   </g>
@@ -63,7 +63,7 @@
     <circle cx="6" cy="8" r="6" fill="#89e051"/>
     <text x="18" y="12" class="lang-name">Shell</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="2.102022072904932" height="10" fill="#89e051" rx="5"/>
+    <rect x="0" y="20" width="2.1020738161264205" height="10" fill="#89e051" rx="5"/>
     <text x="315" y="14" class="lang-stats">52.1k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">0.7%</text>
   </g>

@@ -1,23 +1,23 @@
 {
   "total_repos_analyzed": 106,
-  "total_lines_added": 8070787,
-  "total_commits": 36431,
+  "total_lines_added": 8072279,
+  "total_commits": 36530,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 5896237,
-      "percentage": 73.1,
+      "lines_added": 5896282,
+      "percentage": 73.0,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "lines_added": 1533897,
+      "lines_added": 1535302,
       "percentage": 19.0,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "lines_added": 314790,
+      "lines_added": 314792,
       "percentage": 3.9,
       "color": "#f1e05a"
     },
@@ -29,7 +29,7 @@
     },
     {
       "name": "SQL",
-      "lines_added": 86692,
+      "lines_added": 86732,
       "percentage": 1.1,
       "color": "#e38c00"
     },
@@ -682,11 +682,11 @@
       }
     },
     "icetrahan/primal-tenant-web": {
-      "last_sha": "f897db04bbb83410537006e28fe33cb728382946",
-      "total_commits": 1431,
-      "total_lines": 574355,
+      "last_sha": "199e76858cbb738b7e5963c18f8f4757c16d514e",
+      "total_commits": 1432,
+      "total_lines": 574381,
       "lang_lines": {
-        "TypeScript": 570398,
+        "TypeScript": 570424,
         "Python": 2255,
         "JavaScript": 1553,
         "Shell": 149
@@ -701,23 +701,23 @@
       }
     },
     "icetrahan/primal-hosted-data": {
-      "last_sha": "f43e6b10725b3dbc230813869344bcd73657884b",
-      "total_commits": 2863,
-      "total_lines": 789126,
+      "last_sha": "989d472b6412d3c6c333a845551712b7cd82c7a4",
+      "total_commits": 2865,
+      "total_lines": 789185,
       "lang_lines": {
-        "TypeScript": 727810,
-        "SQL": 29949,
+        "TypeScript": 727829,
+        "SQL": 29989,
         "Shell": 10879,
         "Python": 18952,
         "JavaScript": 1536
       }
     },
     "icetrahan/primal-voice-launcher": {
-      "last_sha": "93c95a585e5f531a99a9ade277dd51b5adfa8348",
-      "total_commits": 647,
-      "total_lines": 130386,
+      "last_sha": "75fc0972afe10e835cc4a706d549ad69fb95397e",
+      "total_commits": 648,
+      "total_lines": 130388,
       "lang_lines": {
-        "JavaScript": 125109,
+        "JavaScript": 125111,
         "Python": 4975,
         "TypeScript": 30,
         "Shell": 272
@@ -744,11 +744,11 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "f8d3e27f45c0b044488862f0f15daabeda6405bf",
-      "total_commits": 20796,
-      "total_lines": 651802,
+      "last_sha": "29fa588bc5478b6d599e2b619c7b8412178ee611",
+      "total_commits": 20880,
+      "total_lines": 652073,
       "lang_lines": {
-        "Python": 596974,
+        "Python": 597245,
         "Shell": 11214,
         "JavaScript": 19304,
         "Lua": 134,
@@ -872,11 +872,11 @@
       }
     },
     "icetrahan/livekit-rt-server": {
-      "last_sha": "3548272e3991ac4de6fb575031b47d571b68e16d",
-      "total_commits": 39,
-      "total_lines": 13578,
+      "last_sha": "6ee072703674e0618be06e0a0bd7451de4557168",
+      "total_commits": 41,
+      "total_lines": 14712,
       "lang_lines": {
-        "Python": 13578
+        "Python": 14712
       }
     },
     "Arvo-Devs/Reacharound-Emails": {
@@ -924,8 +924,8 @@
       "lang_lines": {}
     },
     "icetrahan/agent-fleet": {
-      "last_sha": "f9ae78224f8eac304ba9653b6e647ba7cf6dd606",
-      "total_commits": 128,
+      "last_sha": "098aec054e82613b6d77cf419f926543b1501b4e",
+      "total_commits": 137,
       "total_lines": 1206,
       "lang_lines": {
         "C": 69,

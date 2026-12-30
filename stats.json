@@ -1,11 +1,11 @@
 {
   "total_repos_analyzed": 107,
-  "total_lines_added": 8999342,
-  "total_commits": 41235,
+  "total_lines_added": 9002568,
+  "total_commits": 41243,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 6632476,
+      "lines_added": 6635702,
       "percentage": 73.7,
       "color": "#3178c6"
     },
@@ -525,11 +525,11 @@
       }
     },
     "icetrahan/primal-billing": {
-      "last_sha": "39d97ddfd0e1222a0e4c97dee3524f60f934ce1a",
-      "total_commits": 2008,
-      "total_lines": 883420,
+      "last_sha": "7ed3897bd00ad3820939efc0695da0d3c3f1928e",
+      "total_commits": 2010,
+      "total_lines": 885307,
       "lang_lines": {
-        "TypeScript": 878258,
+        "TypeScript": 880145,
         "SQL": 2812,
         "JavaScript": 1306,
         "Python": 980,
@@ -671,22 +671,22 @@
       }
     },
     "icetrahan/primal-hosted-api": {
-      "last_sha": "9c08ae67c399c580aa1b8608c720197c63fb5dfb",
-      "total_commits": 490,
-      "total_lines": 123250,
+      "last_sha": "c1f0558c7609cd5fb6b7c654e7c853fb84ec6b14",
+      "total_commits": 491,
+      "total_lines": 123256,
       "lang_lines": {
         "SQL": 1967,
-        "TypeScript": 119205,
+        "TypeScript": 119211,
         "Python": 1988,
         "Shell": 90
       }
     },
     "icetrahan/primal-tenant-web": {
-      "last_sha": "8c83a15b18d6367a3700ce5e837fd317806eef5d",
-      "total_commits": 1671,
-      "total_lines": 677865,
+      "last_sha": "afb8c9a2ea89f731e2f5c32a6c019544ea06b052",
+      "total_commits": 1676,
+      "total_lines": 679198,
       "lang_lines": {
-        "TypeScript": 673373,
+        "TypeScript": 674706,
         "Python": 2303,
         "JavaScript": 2040,
         "Shell": 149

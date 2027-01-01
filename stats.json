@@ -1,11 +1,11 @@
 {
   "total_repos_analyzed": 107,
-  "total_lines_added": 9065876,
-  "total_commits": 41590,
+  "total_lines_added": 9070918,
+  "total_commits": 41618,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 6695942,
+      "lines_added": 6700453,
       "percentage": 73.9,
       "color": "#3178c6"
     },
@@ -23,7 +23,7 @@
     },
     {
       "name": "SQL",
-      "lines_added": 94130,
+      "lines_added": 94157,
       "percentage": 1.0,
       "color": "#e38c00"
     },
@@ -35,7 +35,7 @@
     },
     {
       "name": "Go",
-      "lines_added": 57014,
+      "lines_added": 57518,
       "percentage": 0.6,
       "color": "#00ADD8"
     },
@@ -60,7 +60,7 @@
     {
       "name": "C",
       "lines_added": 4535,
-      "percentage": 0.1,
+      "percentage": 0.0,
       "color": "#555555"
     }
   ],
@@ -82,15 +82,15 @@
       }
     },
     "Arvo-OFM/ofmanager-api": {
-      "last_sha": "fbd9f9ca99ec5160c60afe26af30d2ec8efd3e7b",
-      "total_commits": 888,
-      "total_lines": 939364,
+      "last_sha": "68688c33852c0bf23ab8be3015cc986e426a00d5",
+      "total_commits": 894,
+      "total_lines": 944406,
       "lang_lines": {
-        "TypeScript": 859011,
-        "SQL": 6914,
+        "TypeScript": 863522,
+        "SQL": 6941,
         "JavaScript": 5963,
         "Shell": 2742,
-        "Go": 57014,
+        "Go": 57518,
         "Python": 7720
       }
     },
@@ -745,8 +745,8 @@
       }
     },
     "icetrahan/primal-everything-meta": {
-      "last_sha": "2b8d3777074a0a7ae9e30b978154db1127f7291c",
-      "total_commits": 24078,
+      "last_sha": "ea43ea0eb0201f835bba31f206c1d2b075246275",
+      "total_commits": 24100,
       "total_lines": 666210,
       "lang_lines": {
         "Python": 609134,
